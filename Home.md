@@ -2,6 +2,8 @@
 
 Solar irradiation modeling, shadows analysis, and shading simulation within Rhino/Grasshopper.
 
+* **Target Framework:** `net10.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
