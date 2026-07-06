@@ -1,5 +1,3 @@
-# DiGi.Solar.Rhino Wiki
-
 Solar irradiation modeling, shadows analysis, and shading simulation within Rhino/Grasshopper.
 
 * **Target Framework:** `net10.0-windows`
